@@ -226,7 +226,7 @@
   };
 
   const NBSP = ' ', NNBSP = ' ';
-  // « 2 600 € » en français, « €2,600 » en anglais (comme med-san.art).
+  // « 1 300 € » en français, « €1,300 » en anglais (comme med-san.art).
   const euros = (c) => (EN
     ? `€${Math.round(c / 100).toLocaleString('en-GB')}`
     : `${Math.round(c / 100).toLocaleString('fr-FR').replace(/\s/g, NNBSP)}${NBSP}€`);
