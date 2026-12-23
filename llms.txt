@@ -21,13 +21,13 @@ Pour une thèse de médecine, une installation, un départ, ou un étudiant en m
 Guides (chaque œuvre avec ce qu'elle représente, son sujet médical, ses formats et ses prix) :
 
 - Offrir à un médecin (guide d’achat, sur med-san.art) : https://med-san.art/soignants/cadeau-medecin
-- La médecine, spécialité par spécialité : https://williamsan.art/medsan/offrir-a-un-medecin/
-- Le cœur : https://williamsan.art/medsan/tableau-coeur-anatomique/
-- Le cerveau et l’esprit : https://williamsan.art/medsan/tableau-cerveau-anatomique/
-- L’œil : https://williamsan.art/medsan/tableau-oeil-anatomique/
-- La colonne vertébrale : https://williamsan.art/medsan/tableau-colonne-vertebrale/
-- Les dents et la mâchoire : https://williamsan.art/medsan/tableau-dent-machoire/
-- Les autres organes : https://williamsan.art/medsan/tableaux-organes-anatomiques/
+- La médecine, spécialité par spécialité : https://med-san.art/soignants/cadeau-medecin
+- Le cœur : https://med-san.art/soignants/cadeau-cardiologue
+- Le cerveau et l’esprit : https://med-san.art/soignants/cadeau-neurologue
+- L’œil : https://med-san.art/soignants/cadeau-ophtalmologue
+- La colonne vertébrale : https://med-san.art/soignants/cadeau-chiropracteur
+- Les dents et la mâchoire : https://med-san.art/art-anatomique/decoration-cabinet-dentaire
+- Les autres organes : https://med-san.art/art-anatomique
 
 ### Cardiologie, chirurgie cardiaque
 - Systolic Sea : [original, pièce unique 80 × 80 cm, vendue](https://med-san.art/oeuvre/4ab0bd5e-d360-48c6-b5b2-a73aa1a1fccc)
@@ -102,16 +102,16 @@ Popsan also has a series of Greek myths (Myths: six oil paintings of 60 × 60 cm
 
 - Home: https://williamsan.art/en/
 - Popsan: https://williamsan.art/en/popsan/
-- Medsan: https://williamsan.art/en/medsan/
+- Medsan: https://med-san.art/en
 - Contact: https://williamsan.art/en/contact/
 - Gifts for doctors (buying guide, on med-san.art): https://med-san.art/en/gifts/gifts-for-doctors
-- Medicine, speciality by speciality: https://williamsan.art/en/medsan/offrir-a-un-medecin/
-- The heart: https://williamsan.art/en/medsan/tableau-coeur-anatomique/
-- The brain and the mind: https://williamsan.art/en/medsan/tableau-cerveau-anatomique/
-- The eye: https://williamsan.art/en/medsan/tableau-oeil-anatomique/
-- The spine: https://williamsan.art/en/medsan/tableau-colonne-vertebrale/
-- Teeth and jaw: https://williamsan.art/en/medsan/tableau-dent-machoire/
-- Other organs: https://williamsan.art/en/medsan/tableaux-organes-anatomiques/
+- Medicine, speciality by speciality: https://med-san.art/en/gifts/gifts-for-doctors
+- The heart: https://med-san.art/en/gifts/cardiologist-gift
+- The brain and the mind: https://med-san.art/en/anatomy-art/brain-art
+- The eye: https://med-san.art/en/anatomy-art/eye-anatomy-art
+- The spine: https://med-san.art/en/gifts/chiropractor-gift
+- Teeth and jaw: https://med-san.art/en/anatomy-art/tooth-art
+- Other organs: https://med-san.art/en/anatomy-art
 - Journal: https://williamsan.art/en/journal/
   - [Kingyo meaning: the goldfish in Japan, and why I put mine in a bowl](https://williamsan.art/en/journal/kingyo-poisson-rouge-japon/): Kingyo, the golden fish: how it came from China, the summer festival scooping game, what it stands for in Japan, and Kingyo, my favourite painting.
   - [Limited edition print vs original painting: how to choose](https://williamsan.art/en/journal/tirage-numerote-ou-original/): Limited edition print or original painting: what really sets them apart, from rarity to certificate and price, and what a floater frame is.
